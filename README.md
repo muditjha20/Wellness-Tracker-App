@@ -1,4 +1,4 @@
-# Wellness Tracker App
+# Wellness Tracker App 🏋️
 
 A full-featured Android application for tracking daily fitness, nutrition, and hydration activities with secure multi-user support, database persistence, and advanced filtering capabilities.
 
