@@ -12,7 +12,16 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.WellnessTrackerApp">
         <activity
-            android:name=".MainActivity"
+            android:name=".HelpfulLinks"
+            android:exported="false" />
+        <activity
+            android:name=".ViewMyEntries"
+            android:exported="false" />
+        <activity
+            android:name=".HydrationTracker"
+            android:exported="false" />
+        <activity
+            android:name=".HomePage"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
