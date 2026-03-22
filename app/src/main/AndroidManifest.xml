@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.WellnessTrackerApp">
         <activity
+            android:name=".ViewMyEntries"
+            android:exported="false" />
+        <activity
             android:name=".HelpfulLinks"
             android:exported="false" />
         <activity

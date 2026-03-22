@@ -19,7 +19,7 @@ import androidx.core.view.WindowInsetsCompat;
  */
 public class HydrationTracker extends AppCompatActivity {
 
-    String username = "Mike";
+    int userId = 1;
 
 
     @Override
@@ -42,8 +42,8 @@ public class HydrationTracker extends AppCompatActivity {
         btnSave.setOnClickListener(v -> {
 
             int cups = seekBar.getProgress();
-            UserHydration userHydration = helper.saveHydration(username, cups);
-            String result = "You drunk " + userHydration.getCups() + " cups of water at " + userHydration.getDate();
+            UserHydration userHydration = helper.saveHydration(userId, cups);
+            String result = "You drunk " + userHydration.getCups() + " cups of water at " + userHydration.getReadableDate();
             tvResult.setText(result);
         });
 

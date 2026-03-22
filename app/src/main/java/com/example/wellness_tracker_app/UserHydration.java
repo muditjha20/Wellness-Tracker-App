@@ -11,20 +11,16 @@ import java.time.format.DateTimeFormatter;
  */
 public class UserHydration {
     private int userId;
-    private String username;
     private int cups;
     private long date;
 
-    public UserHydration(String username, int cups, long date){
-        this.username = username;
+    public UserHydration(int userId, int cups, long date){
+        this.userId = userId;
         this.cups = cups;
         this.date = date;
     }
 
     public int getUserId() { return userId; }
-    public String getUsername() {
-        return username;
-    }
 
     public int getCups() {
         return cups;
@@ -35,11 +31,10 @@ public class UserHydration {
     }
 
     public String getReadableDate() {
-        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss")
+        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd")
                 .withZone(ZoneId.systemDefault());
 
-        String readableDate = formatter.format(Instant.ofEpochMilli(date));
-        return readableDate;
+        return formatter.format(Instant.ofEpochMilli(date));
     }
 
 }
